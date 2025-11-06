@@ -34,6 +34,10 @@ slock-squares-1.5.diff
 slock-squares-password-1.5.diff
 slock-user-1.5.diff
 
+License
+-------
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 Credits
 -------
 This project is based on slock, developed by the suckless 
